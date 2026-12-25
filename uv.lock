@@ -395,7 +395,7 @@ wheels = [
 ]
 
 [[package]]
-name = "credit-card-fraud"
+name = "credit-card-fraud-analytics"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
